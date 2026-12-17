@@ -138,3 +138,57 @@
 2026-12-17 10:09:22,780 UTC | INFO | target | Transmission requested on 169.254.214.172
 2026-12-17 10:09:27,577 UTC | INFO | td_simulator.controller | Target transmission stopped
 2026-12-17 10:09:31,971 UTC | INFO | simulation | STOPPED
+2026-12-17 10:42:28,240 UTC | INFO | td_simulator.network.imu_receiver | IMU state: DISCONNECTED
+2026-12-17 10:42:28,242 UTC | INFO | td_simulator.controller | IMU receiver stopped
+2026-12-17 10:42:28,243 UTC | INFO | td_simulator.controller | IMU receiver started
+2026-12-17 10:42:28,244 UTC | INFO | imu | Reception started on 169.254.214.171
+2026-12-17 10:42:28,258 UTC | INFO | td_simulator.network.imu_receiver | IMU state: WAITING
+2026-12-17 10:42:31,062 UTC | ERROR | application | Load a playback file first
+2026-12-17 10:42:52,716 UTC | INFO | simulation | Loaded 61 samples
+2026-12-17 10:42:55,257 UTC | INFO | simulation | RUNNING
+2026-12-17 10:42:55,259 UTC | INFO | td_simulator.controller | Target transmission started
+2026-12-17 10:42:55,260 UTC | INFO | target | Transmission requested on 169.254.214.172
+2026-12-17 10:59:29,683 UTC | INFO | td_simulator.controller | Target transmission stopped
+2026-12-17 10:59:29,686 UTC | INFO | simulation | STOPPED
+2026-12-17 11:38:10,428 UTC | INFO | td_simulator.network.imu_receiver | IMU state: DISCONNECTED
+2026-12-17 11:38:10,433 UTC | INFO | td_simulator.controller | IMU receiver stopped
+2026-12-17 11:38:10,437 UTC | INFO | application | Shutdown
+2026-12-17 11:38:10,448 UTC | INFO | td_simulator.application | Application shutdown
+2026-12-17 11:42:54,637 UTC | INFO | td_simulator.application | Application startup
+2026-12-17 11:43:51,939 UTC | INFO | td_simulator.controller | IMU receiver started
+2026-12-17 11:43:51,941 UTC | INFO | imu | Reception started on 169.254.214.171
+2026-12-17 11:43:51,943 UTC | INFO | td_simulator.network.imu_receiver | IMU state: WAITING
+2026-12-17 11:43:52,001 UTC | INFO | td_simulator.network.imu_receiver | IMU state: RECEIVING
+2026-12-17 11:43:56,069 UTC | INFO | simulation | RUNNING
+2026-12-17 11:43:56,071 UTC | INFO | td_simulator.controller | Target transmission started
+2026-12-17 11:43:56,073 UTC | INFO | target | Transmission requested on 169.254.214.172
+2026-12-17 11:44:04,470 UTC | INFO | td_simulator.controller | Target transmission stopped
+2026-12-17 11:44:04,471 UTC | INFO | td_simulator.controller | Target transmission started
+2026-12-17 11:44:04,473 UTC | INFO | target | Transmission requested on 169.254.214.172
+2026-12-17 11:52:40,660 UTC | INFO | td_simulator.network.imu_receiver | IMU state: STALE
+2026-12-17 11:52:48,725 UTC | INFO | simulation | RUNNING
+2026-12-17 11:52:52,219 UTC | INFO | simulation | RUNNING
+2026-12-17 11:52:53,454 UTC | INFO | simulation | RUNNING
+2026-12-17 11:52:54,363 UTC | INFO | simulation | RUNNING
+2026-12-17 11:52:55,639 UTC | INFO | simulation | RUNNING
+2026-12-17 11:53:01,789 UTC | INFO | td_simulator.network.imu_receiver | IMU state: DISCONNECTED
+2026-12-17 11:53:01,793 UTC | INFO | td_simulator.controller | IMU receiver stopped
+2026-12-17 12:32:11,518 UTC | INFO | simulation | RUNNING
+2026-12-17 12:32:11,523 UTC | INFO | td_simulator.controller | Target transmission stopped
+2026-12-17 12:32:11,525 UTC | INFO | td_simulator.controller | Target transmission started
+2026-12-17 12:32:11,528 UTC | INFO | target | Transmission requested on 169.254.214.172
+2026-12-17 12:32:13,810 UTC | INFO | td_simulator.controller | IMU receiver started
+2026-12-17 12:32:13,813 UTC | INFO | imu | Reception started on 169.254.214.171
+2026-12-17 12:32:13,815 UTC | INFO | td_simulator.network.imu_receiver | IMU state: WAITING
+2026-12-17 12:32:16,211 UTC | INFO | td_simulator.controller | Target transmission stopped
+2026-12-17 12:32:16,213 UTC | INFO | td_simulator.controller | Target transmission started
+2026-12-17 12:32:16,216 UTC | INFO | target | Transmission requested on 169.254.214.172
+2026-12-17 12:52:05,510 UTC | INFO | simulation | RUNNING
+2026-12-17 12:52:05,512 UTC | INFO | td_simulator.controller | Target transmission stopped
+2026-12-17 12:52:05,513 UTC | INFO | td_simulator.controller | Target transmission started
+2026-12-17 12:52:05,515 UTC | INFO | target | Transmission requested on 169.254.214.172
+2026-12-17 13:28:58,403 UTC | INFO | td_simulator.network.imu_receiver | IMU state: DISCONNECTED
+2026-12-17 13:28:58,408 UTC | INFO | td_simulator.controller | IMU receiver stopped
+2026-12-17 13:28:58,410 UTC | INFO | td_simulator.controller | Target transmission stopped
+2026-12-17 13:28:58,415 UTC | INFO | application | Shutdown
+2026-12-17 13:28:58,423 UTC | INFO | td_simulator.application | Application shutdown
