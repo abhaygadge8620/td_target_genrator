@@ -66,7 +66,7 @@ The `./launch.sh` script uses the local virtual environment when present.
 
 | Section | Parameters | Initial values |
 |---|---|---|
-| `application` | name, theme, log_level, auto_start | TD Laboratory Simulator; dark; INFO; false |
+| `application` | name, theme, log_level, auto_start | TD Simulator; dark; INFO; false |
 | `imu_receiver` | enabled, multicast_group, port, iface, root_topic | true; 239.255.0.20; 50020; auto; IMU |
 | `imu_receiver` | staleness_ms, recv_buffer_bytes | 500; 0 |
 | `visualization` | pan_min_deg, pan_max_deg, tilt_min_deg, tilt_max_deg, angle_precision | -110; 110; 0; 70; 2 |
