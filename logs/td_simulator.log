@@ -138,3 +138,305 @@
 2026-12-17 10:09:22,780 UTC | INFO | target | Transmission requested on 169.254.214.172
 2026-12-17 10:09:27,577 UTC | INFO | td_simulator.controller | Target transmission stopped
 2026-12-17 10:09:31,971 UTC | INFO | simulation | STOPPED
+2026-12-17 10:42:28,240 UTC | INFO | td_simulator.network.imu_receiver | IMU state: DISCONNECTED
+2026-12-17 10:42:28,242 UTC | INFO | td_simulator.controller | IMU receiver stopped
+2026-12-17 10:42:28,243 UTC | INFO | td_simulator.controller | IMU receiver started
+2026-12-17 10:42:28,244 UTC | INFO | imu | Reception started on 169.254.214.171
+2026-12-17 10:42:28,258 UTC | INFO | td_simulator.network.imu_receiver | IMU state: WAITING
+2026-12-17 10:42:31,062 UTC | ERROR | application | Load a playback file first
+2026-12-17 10:42:52,716 UTC | INFO | simulation | Loaded 61 samples
+2026-12-17 10:42:55,257 UTC | INFO | simulation | RUNNING
+2026-12-17 10:42:55,259 UTC | INFO | td_simulator.controller | Target transmission started
+2026-12-17 10:42:55,260 UTC | INFO | target | Transmission requested on 169.254.214.172
+2026-12-17 10:59:29,683 UTC | INFO | td_simulator.controller | Target transmission stopped
+2026-12-17 10:59:29,686 UTC | INFO | simulation | STOPPED
+2026-12-17 11:38:10,428 UTC | INFO | td_simulator.network.imu_receiver | IMU state: DISCONNECTED
+2026-12-17 11:38:10,433 UTC | INFO | td_simulator.controller | IMU receiver stopped
+2026-12-17 11:38:10,437 UTC | INFO | application | Shutdown
+2026-12-17 11:38:10,448 UTC | INFO | td_simulator.application | Application shutdown
+2026-12-17 11:42:54,637 UTC | INFO | td_simulator.application | Application startup
+2026-12-17 11:43:51,939 UTC | INFO | td_simulator.controller | IMU receiver started
+2026-12-17 11:43:51,941 UTC | INFO | imu | Reception started on 169.254.214.171
+2026-12-17 11:43:51,943 UTC | INFO | td_simulator.network.imu_receiver | IMU state: WAITING
+2026-12-17 11:43:52,001 UTC | INFO | td_simulator.network.imu_receiver | IMU state: RECEIVING
+2026-12-17 11:43:56,069 UTC | INFO | simulation | RUNNING
+2026-12-17 11:43:56,071 UTC | INFO | td_simulator.controller | Target transmission started
+2026-12-17 11:43:56,073 UTC | INFO | target | Transmission requested on 169.254.214.172
+2026-12-17 11:44:04,470 UTC | INFO | td_simulator.controller | Target transmission stopped
+2026-12-17 11:44:04,471 UTC | INFO | td_simulator.controller | Target transmission started
+2026-12-17 11:44:04,473 UTC | INFO | target | Transmission requested on 169.254.214.172
+2026-12-17 11:52:40,660 UTC | INFO | td_simulator.network.imu_receiver | IMU state: STALE
+2026-12-17 11:52:48,725 UTC | INFO | simulation | RUNNING
+2026-12-17 11:52:52,219 UTC | INFO | simulation | RUNNING
+2026-12-17 11:52:53,454 UTC | INFO | simulation | RUNNING
+2026-12-17 11:52:54,363 UTC | INFO | simulation | RUNNING
+2026-12-17 11:52:55,639 UTC | INFO | simulation | RUNNING
+2026-12-17 11:53:01,789 UTC | INFO | td_simulator.network.imu_receiver | IMU state: DISCONNECTED
+2026-12-17 11:53:01,793 UTC | INFO | td_simulator.controller | IMU receiver stopped
+2026-12-17 12:32:11,518 UTC | INFO | simulation | RUNNING
+2026-12-17 12:32:11,523 UTC | INFO | td_simulator.controller | Target transmission stopped
+2026-12-17 12:32:11,525 UTC | INFO | td_simulator.controller | Target transmission started
+2026-12-17 12:32:11,528 UTC | INFO | target | Transmission requested on 169.254.214.172
+2026-12-17 12:32:13,810 UTC | INFO | td_simulator.controller | IMU receiver started
+2026-12-17 12:32:13,813 UTC | INFO | imu | Reception started on 169.254.214.171
+2026-12-17 12:32:13,815 UTC | INFO | td_simulator.network.imu_receiver | IMU state: WAITING
+2026-12-17 12:32:16,211 UTC | INFO | td_simulator.controller | Target transmission stopped
+2026-12-17 12:32:16,213 UTC | INFO | td_simulator.controller | Target transmission started
+2026-12-17 12:32:16,216 UTC | INFO | target | Transmission requested on 169.254.214.172
+2026-12-17 12:52:05,510 UTC | INFO | simulation | RUNNING
+2026-12-17 12:52:05,512 UTC | INFO | td_simulator.controller | Target transmission stopped
+2026-12-17 12:52:05,513 UTC | INFO | td_simulator.controller | Target transmission started
+2026-12-17 12:52:05,515 UTC | INFO | target | Transmission requested on 169.254.214.172
+2026-12-17 13:28:58,403 UTC | INFO | td_simulator.network.imu_receiver | IMU state: DISCONNECTED
+2026-12-17 13:28:58,408 UTC | INFO | td_simulator.controller | IMU receiver stopped
+2026-12-17 13:28:58,410 UTC | INFO | td_simulator.controller | Target transmission stopped
+2026-12-17 13:28:58,415 UTC | INFO | application | Shutdown
+2026-12-17 13:28:58,423 UTC | INFO | td_simulator.application | Application shutdown
+2026-12-17 16:39:44,072 UTC | INFO | td_simulator.application | Application startup
+2026-12-17 16:39:55,270 UTC | INFO | simulation | RUNNING
+2026-12-17 16:39:55,274 UTC | INFO | td_simulator.controller | Target transmission started
+2026-12-17 16:39:55,276 UTC | INFO | target | Transmission requested on 169.254.214.172
+2026-12-17 17:23:27,325 UTC | INFO | simulation | RUNNING
+2026-12-17 17:23:27,331 UTC | INFO | td_simulator.controller | Target transmission stopped
+2026-12-17 17:23:27,332 UTC | INFO | td_simulator.controller | Target transmission started
+2026-12-17 17:23:27,334 UTC | INFO | target | Transmission requested on 169.254.214.172
+2026-12-17 17:24:03,614 UTC | INFO | simulation | RUNNING
+2026-12-17 17:24:03,617 UTC | INFO | td_simulator.controller | Target transmission stopped
+2026-12-17 17:24:03,617 UTC | INFO | td_simulator.controller | Target transmission started
+2026-12-17 17:24:03,618 UTC | INFO | target | Transmission requested on 169.254.214.172
+2026-12-17 17:56:11,082 UTC | INFO | td_simulator.controller | Target transmission stopped
+2026-12-17 17:56:11,082 UTC | INFO | application | Shutdown
+2026-12-17 17:56:11,099 UTC | INFO | td_simulator.application | Application shutdown
+2026-12-18 12:06:45,745 UTC | INFO | td_simulator.application | Application startup
+2026-12-18 12:06:55,310 UTC | INFO | simulation | RUNNING
+2026-12-18 12:06:55,319 UTC | INFO | td_simulator.controller | Target transmission started
+2026-12-18 12:06:55,322 UTC | INFO | target | Transmission requested on 169.254.214.172
+2026-12-18 12:06:55,331 UTC | ERROR | td_simulator.network.target_publisher | Target socket failure
+Traceback (most recent call last):
+  File "/mnt/d/C DRIVE in data/Td_target/TD_Target_Generator_Simulator/td_simulator/network/target_publisher.py", line 44, in run
+    s=self.settings; manager.open(s['multicast_group'],s['port'],s['iface'],s['ttl'],s['loopback']); self.state_changed.emit('TRANSMITTING')
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/d/C DRIVE in data/Td_target/TD_Target_Generator_Simulator/td_simulator/network/socket_manager.py", line 36, in open
+    address=resolve_interface(iface)
+            ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/d/C DRIVE in data/Td_target/TD_Target_Generator_Simulator/td_simulator/network/interfaces.py", line 29, in resolve_interface
+    if not matches: raise ValueError(f'Network interface {selected!r} is unavailable')
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: Network interface '169.254.214.172' is unavailable
+2026-12-18 12:06:55,354 UTC | ERROR | application | Network interface '169.254.214.172' is unavailable
+2026-12-18 12:06:55,380 UTC | ERROR | target | Network interface '169.254.214.172' is unavailable
+2026-12-18 12:07:04,436 UTC | INFO | td_simulator.controller | Target transmission stopped
+2026-12-18 12:07:04,471 UTC | INFO | simulation | STOPPED
+2026-12-18 12:07:06,550 UTC | INFO | simulation | STOPPED
+2026-12-18 12:07:58,245 UTC | INFO | application | Shutdown
+2026-12-18 12:07:58,248 UTC | INFO | td_simulator.application | Application shutdown
+2026-12-18 12:08:28,016 UTC | INFO | td_simulator.application | Application startup
+2026-12-18 12:08:32,319 UTC | INFO | simulation | RUNNING
+2026-12-18 12:08:32,322 UTC | INFO | td_simulator.controller | Target transmission started
+2026-12-18 12:08:32,323 UTC | INFO | target | Transmission requested on 169.254.214.172
+2026-12-18 12:08:33,954 UTC | INFO | td_simulator.controller | Target transmission stopped
+2026-12-18 12:08:33,956 UTC | INFO | td_simulator.controller | Target transmission started
+2026-12-18 12:08:33,957 UTC | INFO | target | Transmission requested on 169.254.214.172
+2026-12-18 12:16:46,167 UTC | INFO | td_simulator.controller | Target transmission stopped
+2026-12-18 12:16:46,169 UTC | INFO | td_simulator.controller | Target transmission started
+2026-12-18 12:16:46,171 UTC | INFO | target | Transmission requested on 169.254.214.172
+2026-12-18 12:22:00,866 UTC | INFO | td_simulator.controller | Target transmission stopped
+2026-12-18 12:22:00,871 UTC | INFO | simulation | STOPPED
+2026-12-18 12:22:14,087 UTC | ERROR | application | Start offline simulation before target transmission
+2026-12-18 12:22:30,954 UTC | INFO | application | Shutdown
+2026-12-18 12:22:30,957 UTC | INFO | td_simulator.application | Application shutdown
+2026-12-18 12:25:21,375 UTC | INFO | td_simulator.application | Application startup
+2026-12-18 12:25:32,742 UTC | INFO | simulation | RUNNING
+2026-12-18 12:25:32,745 UTC | INFO | td_simulator.controller | Target transmission started
+2026-12-18 12:25:32,747 UTC | INFO | target | Transmission requested on 169.254.214.172
+2026-12-18 12:25:37,624 UTC | INFO | td_simulator.controller | Target transmission stopped
+2026-12-18 12:25:37,626 UTC | INFO | td_simulator.controller | Target transmission started
+2026-12-18 12:25:37,627 UTC | INFO | target | Transmission requested on 169.254.214.172
+2026-12-18 12:57:17,162 UTC | INFO | td_simulator.controller | Target transmission stopped
+2026-12-18 12:57:17,166 UTC | INFO | simulation | STOPPED
+2026-12-18 12:57:18,737 UTC | INFO | simulation | STOPPED
+2026-12-18 12:57:46,367 UTC | INFO | simulation | STOPPED
+2026-12-18 12:57:47,229 UTC | INFO | configuration | Settings saved and applied
+2026-12-18 12:57:50,137 UTC | INFO | simulation | RUNNING
+2026-12-18 12:57:50,140 UTC | INFO | td_simulator.controller | Target transmission started
+2026-12-18 12:57:50,142 UTC | INFO | target | Transmission requested on 169.254.214.172
+2026-12-18 12:57:54,108 UTC | INFO | td_simulator.controller | Target transmission stopped
+2026-12-18 12:57:54,109 UTC | INFO | td_simulator.controller | Target transmission started
+2026-12-18 12:57:54,110 UTC | INFO | target | Transmission requested on 169.254.214.172
+2026-12-18 13:20:11,308 UTC | INFO | td_simulator.controller | Target transmission stopped
+2026-12-18 13:20:11,312 UTC | INFO | simulation | STOPPED
+2026-12-18 13:20:13,317 UTC | INFO | simulation | STOPPED
+2026-12-18 13:20:15,051 UTC | INFO | simulation | STOPPED
+2026-12-18 14:48:09,397 UTC | INFO | application | Shutdown
+2026-12-18 14:48:09,414 UTC | INFO | td_simulator.application | Application shutdown
+2026-12-18 14:55:29,007 UTC | INFO | td_simulator.application | Application startup
+2026-12-18 15:02:06,466 UTC | INFO | simulation | RUNNING
+2026-12-18 15:02:06,468 UTC | INFO | td_simulator.controller | Target transmission started
+2026-12-18 15:02:06,469 UTC | INFO | target | Transmission requested on 169.254.214.172
+2026-12-18 15:02:10,566 UTC | INFO | td_simulator.controller | Target transmission stopped
+2026-12-18 15:02:10,569 UTC | INFO | td_simulator.controller | Target transmission started
+2026-12-18 15:02:10,572 UTC | INFO | target | Transmission requested on 169.254.214.172
+2026-12-18 15:09:11,182 UTC | INFO | simulation | RUNNING
+2026-12-18 15:09:11,187 UTC | INFO | td_simulator.controller | Target transmission stopped
+2026-12-18 15:09:11,190 UTC | INFO | td_simulator.controller | Target transmission started
+2026-12-18 15:09:11,193 UTC | INFO | target | Transmission requested on 169.254.214.172
+2026-12-18 15:09:12,654 UTC | INFO | td_simulator.controller | Target transmission stopped
+2026-12-18 15:09:12,656 UTC | INFO | td_simulator.controller | Target transmission started
+2026-12-18 15:09:12,658 UTC | INFO | target | Transmission requested on 169.254.214.172
+2026-12-18 15:11:42,115 UTC | INFO | simulation | RUNNING
+2026-12-18 15:11:42,118 UTC | INFO | td_simulator.controller | Target transmission stopped
+2026-12-18 15:11:42,121 UTC | INFO | td_simulator.controller | Target transmission started
+2026-12-18 15:11:42,124 UTC | INFO | target | Transmission requested on 169.254.214.172
+2026-12-18 15:11:45,639 UTC | INFO | td_simulator.controller | Target transmission stopped
+2026-12-18 15:11:45,643 UTC | INFO | td_simulator.controller | Target transmission started
+2026-12-18 15:11:45,647 UTC | INFO | target | Transmission requested on 169.254.214.172
+2026-12-18 15:11:47,919 UTC | INFO | td_simulator.controller | Target transmission stopped
+2026-12-18 15:11:47,920 UTC | INFO | td_simulator.controller | Target transmission started
+2026-12-18 15:11:47,922 UTC | INFO | target | Transmission requested on 169.254.214.172
+2026-12-18 15:11:49,183 UTC | INFO | simulation | RUNNING
+2026-12-18 15:11:49,187 UTC | INFO | td_simulator.controller | Target transmission stopped
+2026-12-18 15:11:49,189 UTC | INFO | td_simulator.controller | Target transmission started
+2026-12-18 15:11:49,192 UTC | INFO | target | Transmission requested on 169.254.214.172
+2026-12-18 15:17:26,298 UTC | INFO | simulation | RUNNING
+2026-12-18 15:17:26,304 UTC | INFO | td_simulator.controller | Target transmission stopped
+2026-12-18 15:17:26,307 UTC | INFO | td_simulator.controller | Target transmission started
+2026-12-18 15:17:26,310 UTC | INFO | target | Transmission requested on 169.254.214.172
+2026-12-18 15:17:31,328 UTC | INFO | td_simulator.controller | Target transmission stopped
+2026-12-18 15:17:31,329 UTC | INFO | td_simulator.controller | Target transmission started
+2026-12-18 15:17:31,333 UTC | INFO | target | Transmission requested on 169.254.214.172
+2026-12-18 15:24:01,376 UTC | INFO | simulation | RUNNING
+2026-12-18 15:24:01,379 UTC | INFO | td_simulator.controller | Target transmission stopped
+2026-12-18 15:24:01,381 UTC | INFO | td_simulator.controller | Target transmission started
+2026-12-18 15:24:01,383 UTC | INFO | target | Transmission requested on 169.254.214.172
+2026-12-18 15:24:04,290 UTC | INFO | td_simulator.controller | Target transmission stopped
+2026-12-18 15:24:04,292 UTC | INFO | td_simulator.controller | Target transmission started
+2026-12-18 15:24:04,296 UTC | INFO | target | Transmission requested on 169.254.214.172
+2026-12-18 15:30:19,825 UTC | INFO | td_simulator.controller | Target transmission stopped
+2026-12-18 15:30:19,827 UTC | INFO | application | Shutdown
+2026-12-18 15:30:19,833 UTC | INFO | td_simulator.application | Application shutdown
+2026-12-21 09:27:09,587 UTC | INFO | td_simulator.application | Application startup
+2026-12-21 09:27:27,453 UTC | INFO | td_simulator.controller | IMU receiver started
+2026-12-21 09:27:27,455 UTC | INFO | imu | Reception started on 169.254.214.171
+2026-12-21 09:27:27,477 UTC | INFO | td_simulator.network.imu_receiver | IMU state: WAITING
+2026-12-21 09:27:29,989 UTC | INFO | td_simulator.network.imu_receiver | IMU state: DISCONNECTED
+2026-12-21 09:27:29,992 UTC | INFO | td_simulator.controller | IMU receiver stopped
+2026-12-21 09:27:45,606 UTC | INFO | simulation | RUNNING
+2026-12-21 09:27:45,607 UTC | INFO | td_simulator.controller | Target transmission started
+2026-12-21 09:27:45,608 UTC | INFO | target | Transmission requested on 169.254.214.172
+2026-12-21 09:27:54,095 UTC | INFO | td_simulator.controller | Target transmission stopped
+2026-12-21 09:27:54,095 UTC | INFO | td_simulator.controller | Target transmission started
+2026-12-21 09:27:54,096 UTC | INFO | target | Transmission requested on 169.254.214.172
+2026-12-21 09:27:59,846 UTC | INFO | td_simulator.controller | Target transmission stopped
+2026-12-21 09:28:02,065 UTC | INFO | td_simulator.controller | Target transmission started
+2026-12-21 09:28:02,067 UTC | INFO | target | Transmission requested on 169.254.214.172
+2026-12-21 09:28:04,038 UTC | INFO | td_simulator.controller | Target transmission stopped
+2026-12-21 09:28:10,276 UTC | INFO | td_simulator.controller | Target transmission started
+2026-12-21 09:28:10,278 UTC | INFO | target | Transmission requested on 169.254.214.172
+2026-12-21 14:09:00,692 UTC | ERROR | td_simulator.network.target_publisher | Target socket failure
+Traceback (most recent call last):
+  File "D:\C DRIVE in data\Td_target\TD_Target_Generator_Simulator\td_simulator\network\target_publisher.py", line 53, in run
+    size=manager.send(encode_packet(packet)); self.sequence+=1; self.count+=1; self.bytes_sent+=size; self.transmitted.emit(packet,size)
+  File "D:\C DRIVE in data\Td_target\TD_Target_Generator_Simulator\td_simulator\network\socket_manager.py", line 48, in send
+    count=self.sock.sendto(data,self.destination)
+OSError: [WinError 10055] An operation on a socket could not be performed because the system lacked sufficient buffer space or because a queue was full
+2026-12-21 14:09:01,608 UTC | ERROR | application | [WinError 10055] An operation on a socket could not be performed because the system lacked sufficient buffer space or because a queue was full
+2026-12-21 14:09:02,481 UTC | ERROR | target | [WinError 10055] An operation on a socket could not be performed because the system lacked sufficient buffer space or because a queue was full
+2026-12-21 15:50:35,440 UTC | INFO | td_simulator.controller | Target transmission stopped
+2026-12-21 15:50:35,443 UTC | INFO | application | Shutdown
+2026-12-21 15:50:35,504 UTC | INFO | td_simulator.application | Application shutdown
+2026-12-22 09:41:03,401 UTC | INFO | td_simulator.application | Application startup
+2026-12-22 09:41:46,683 UTC | INFO | simulation | RUNNING
+2026-12-22 09:41:46,686 UTC | INFO | td_simulator.controller | Target transmission started
+2026-12-22 09:41:46,687 UTC | INFO | target | Transmission requested on 169.254.214.172
+2026-12-22 09:41:48,608 UTC | INFO | td_simulator.controller | Target transmission stopped
+2026-12-22 09:41:48,610 UTC | INFO | simulation | STOPPED
+2026-12-22 09:41:51,117 UTC | INFO | simulation | RUNNING
+2026-12-22 09:41:51,118 UTC | INFO | td_simulator.controller | Target transmission started
+2026-12-22 09:41:51,120 UTC | INFO | target | Transmission requested on 169.254.214.172
+2026-12-22 09:41:52,510 UTC | INFO | td_simulator.controller | Target transmission stopped
+2026-12-22 09:41:52,512 UTC | INFO | simulation | STOPPED
+2026-12-22 09:41:54,413 UTC | INFO | simulation | STOPPED
+2026-12-22 09:41:57,090 UTC | INFO | simulation | RUNNING
+2026-12-22 09:41:57,091 UTC | INFO | td_simulator.controller | Target transmission started
+2026-12-22 09:41:57,092 UTC | INFO | target | Transmission requested on 169.254.214.172
+2026-12-22 09:41:59,299 UTC | INFO | td_simulator.controller | Target transmission stopped
+2026-12-22 09:41:59,301 UTC | INFO | simulation | STOPPED
+2026-12-22 09:42:00,941 UTC | INFO | simulation | STOPPED
+2026-12-22 09:42:04,253 UTC | INFO | simulation | STOPPED
+2026-12-22 09:42:06,163 UTC | INFO | simulation | STOPPED
+2026-12-22 09:42:06,995 UTC | INFO | simulation | STOPPED
+2026-12-22 09:42:07,188 UTC | INFO | simulation | STOPPED
+2026-12-22 09:42:07,379 UTC | INFO | simulation | STOPPED
+2026-12-22 09:42:07,551 UTC | INFO | simulation | STOPPED
+2026-12-22 09:42:07,754 UTC | INFO | simulation | STOPPED
+2026-12-22 09:42:08,154 UTC | INFO | simulation | STOPPED
+2026-12-22 09:42:08,347 UTC | INFO | simulation | STOPPED
+2026-12-22 09:42:08,575 UTC | INFO | simulation | STOPPED
+2026-12-22 09:42:08,793 UTC | INFO | simulation | STOPPED
+2026-12-22 09:42:10,039 UTC | INFO | simulation | STOPPED
+2026-12-22 09:43:48,508 UTC | INFO | application | Shutdown
+2026-12-22 09:43:48,517 UTC | INFO | td_simulator.application | Application shutdown
+2026-12-22 09:43:51,572 UTC | INFO | td_simulator.application | Application startup
+2026-12-22 09:44:32,953 UTC | INFO | application | Shutdown
+2026-12-22 09:44:32,962 UTC | INFO | td_simulator.application | Application shutdown
+2026-12-22 09:45:26,793 UTC | INFO | td_simulator.application | Application startup
+2026-12-22 09:45:56,953 UTC | INFO | simulation | RUNNING
+2026-12-22 09:45:56,955 UTC | INFO | td_simulator.controller | Target transmission started
+2026-12-22 09:45:56,956 UTC | INFO | target | Transmission requested on 169.254.214.172
+2026-12-22 09:46:00,437 UTC | INFO | td_simulator.controller | Target transmission stopped
+2026-12-22 09:46:00,438 UTC | INFO | simulation | STOPPED
+2026-12-22 09:46:18,058 UTC | ERROR | application | Tilt must be 0.0 to 50.0 degrees
+2026-12-22 09:46:53,136 UTC | INFO | simulation | STOPPED
+2026-12-22 09:46:53,167 UTC | INFO | configuration | Settings saved and applied
+2026-12-22 09:46:58,525 UTC | INFO | simulation | Loaded 61 samples
+2026-12-22 09:47:00,713 UTC | INFO | simulation | RUNNING
+2026-12-22 09:47:00,714 UTC | INFO | td_simulator.controller | Target transmission started
+2026-12-22 09:47:00,716 UTC | INFO | target | Transmission requested on 169.254.214.172
+2026-12-22 09:47:48,643 UTC | INFO | td_simulator.controller | Target transmission stopped
+2026-12-22 09:47:48,647 UTC | INFO | simulation | STOPPED
+2026-12-22 09:47:50,745 UTC | INFO | simulation | STOPPED
+2026-12-22 09:47:52,215 UTC | INFO | simulation | RUNNING
+2026-12-22 09:47:52,216 UTC | INFO | td_simulator.controller | Target transmission started
+2026-12-22 09:47:52,218 UTC | INFO | target | Transmission requested on 169.254.214.172
+2026-12-22 09:48:11,721 UTC | INFO | td_simulator.controller | Target transmission stopped
+2026-12-22 09:48:11,724 UTC | INFO | simulation | STOPPED
+2026-12-22 09:48:13,392 UTC | INFO | simulation | STOPPED
+2026-12-22 09:48:14,725 UTC | INFO | simulation | STOPPED
+2026-12-22 09:48:16,405 UTC | INFO | simulation | RUNNING
+2026-12-22 09:48:16,406 UTC | INFO | td_simulator.controller | Target transmission started
+2026-12-22 09:48:16,408 UTC | INFO | target | Transmission requested on 169.254.214.172
+2026-12-22 09:48:45,700 UTC | ERROR | td_simulator.network.target_publisher | Target socket failure
+Traceback (most recent call last):
+  File "D:\C DRIVE in data\Td_target\TD_Target_Generator_Simulator\td_simulator\network\target_publisher.py", line 53, in run
+    size=manager.send(encode_packet(packet)); self.sequence+=1; self.count+=1; self.bytes_sent+=size; self.transmitted.emit(packet,size)
+  File "D:\C DRIVE in data\Td_target\TD_Target_Generator_Simulator\td_simulator\network\socket_manager.py", line 48, in send
+    count=self.sock.sendto(data,self.destination)
+OSError: [WinError 10055] An operation on a socket could not be performed because the system lacked sufficient buffer space or because a queue was full
+2026-12-22 09:48:45,704 UTC | ERROR | application | [WinError 10055] An operation on a socket could not be performed because the system lacked sufficient buffer space or because a queue was full
+2026-12-22 09:48:45,845 UTC | ERROR | target | [WinError 10055] An operation on a socket could not be performed because the system lacked sufficient buffer space or because a queue was full
+2026-12-22 09:51:21,042 UTC | INFO | td_simulator.controller | Target transmission stopped
+2026-12-22 09:51:21,045 UTC | INFO | application | Shutdown
+2026-12-22 09:51:21,070 UTC | INFO | td_simulator.application | Application shutdown
+2026-12-22 09:51:32,437 UTC | INFO | td_simulator.application | Application startup
+2026-12-22 09:51:44,439 UTC | ERROR | application | Load a playback file first
+2026-12-22 09:52:29,023 UTC | INFO | simulation | RUNNING
+2026-12-22 09:52:29,025 UTC | INFO | td_simulator.controller | Target transmission started
+2026-12-22 09:52:29,026 UTC | INFO | target | Transmission requested on 169.254.214.172
+2026-12-22 09:52:29,045 UTC | ERROR | td_simulator.network.target_publisher | Target socket failure
+Traceback (most recent call last):
+  File "D:\C DRIVE in data\Td_target\TD_Target_Generator_Simulator\td_simulator\network\target_publisher.py", line 44, in run
+    s=self.settings; manager.open(s['multicast_group'],s['port'],s['iface'],s['ttl'],s['loopback']); self.state_changed.emit('TRANSMITTING')
+                     ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\C DRIVE in data\Td_target\TD_Target_Generator_Simulator\td_simulator\network\socket_manager.py", line 36, in open
+    address=resolve_interface(iface)
+  File "D:\C DRIVE in data\Td_target\TD_Target_Generator_Simulator\td_simulator\network\interfaces.py", line 29, in resolve_interface
+    if not matches: raise ValueError(f'Network interface {selected!r} is unavailable')
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: Network interface '169.254.214.172' is unavailable
+2026-12-22 09:52:29,050 UTC | ERROR | application | Network interface '169.254.214.172' is unavailable
+2026-12-22 09:52:29,126 UTC | ERROR | target | Network interface '169.254.214.172' is unavailable
+2026-12-22 09:54:49,705 UTC | INFO | td_simulator.controller | Target transmission stopped
+2026-12-22 09:54:49,707 UTC | INFO | simulation | STOPPED
+2026-12-22 09:54:49,737 UTC | INFO | configuration | Settings saved and applied
+2026-12-22 10:17:50,553 UTC | INFO | application | Shutdown
+2026-12-22 10:17:50,568 UTC | INFO | td_simulator.application | Application shutdown

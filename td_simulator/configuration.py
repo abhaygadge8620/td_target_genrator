@@ -8,7 +8,7 @@ from .constants import MODES
 from .utils.validators import multicast_group, udp_port, finite_number
 
 DEFAULTS = {
- 'application': {'name':'TD Laboratory Simulator','theme':'dark','log_level':'INFO','auto_start':'false'},
+ 'application': {'name':'TD Simulator','theme':'dark','log_level':'INFO','auto_start':'false'},
  'imu_receiver': {'enabled':'true','multicast_group':'239.255.0.20','port':'50020','iface':'auto','root_topic':'IMU','staleness_ms':'500','recv_buffer_bytes':'0'},
  'visualization': {'pan_min_deg':'-110.0','pan_max_deg':'110.0','tilt_min_deg':'0.0','tilt_max_deg':'70.0','angle_precision':'2'},
  'simulation': {'mode':'manual','interval_ms':'1000','random_seed':'42','history_size':'240','linear_pan_speed_dps':'10.0','linear_tilt_speed_dps':'5.0','linear_pan_direction':'right','linear_tilt_direction':'up'},
